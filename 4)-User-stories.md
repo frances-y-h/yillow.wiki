@@ -69,11 +69,23 @@
 
 ## Agent side
 * As a agent, I would like to schedule the appointments
+
+***Acceptance Criteria***
 - [ ] At my agent dashboard, which can be accessed through nav bar, I can see the appointments request that has not been taken by other agents. I can snatch that appointment
 - [ ] Once I snatched that appointment, I can edit appointment time or cancel appointment.
 - [ ] The canceled appointments only grayed out, not disappeared from my list, so I know that it has been canceled, not disappeared.
 
 
 # Reviews
-Users can review agents
+## User
+* As a user, I would like to review the agent who has taken me on a tour.
 
+***Acceptance Criteria***
+- [ ] At the appointment view, I can see the appointments that is passed current time and click on the button to review agent
+- [ ] I can only give star rating reviews, but I can also choose to leave a review message
+
+## Agent
+* As an agent, I would like to see my reviews
+
+***Acceptance Criteria***
+- [ ] In my agent dashboard, I can see my ratings by each user and the review message
