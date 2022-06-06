@@ -83,20 +83,19 @@
 | rating      | integer   | not null                |
 | review      | text      |                         |
 
-```
-table appointments {
-  id integer pk [not null]
-  agent_id integer [not null, ref: > users.id]
-  user_id integer [not null, ref: > users.id]
-  property_id integer [not null, ref: > properties.id]
-  appointment datetime [not null]
-  message text
-  canceled boolean
-}
-```
-```
-table user_likes {
-  user_id integer pk [not null, ref: <> users.id]
-  property_id integer pk [not null, ref: <> properties.id]
-}
-```
+# Appointments
+| Column Name | Data Type | Details                      |
+|-------------|-----------|------------------------------|
+| id          | integer   | pk, not null                 |
+| agent_id    | integer   | not null, ref: users.id      |
+| user_id     | integer   | not null, ref: users.id      |
+| property_id | integer   | not null, ref: properties.id |
+| appointment | datetime  | not null                     |
+| message     | text      |                              |
+| canceled    | boolean   |                              |
+
+# Likes/Saved Home
+| Column Name | Data Type | Details                          |
+|-------------|-----------|----------------------------------|
+| user_id     | integer   | pk, not null, ref: users.id      |
+| property_id | integer   | pk, not null, ref: properties.id |
