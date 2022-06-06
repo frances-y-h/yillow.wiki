@@ -66,14 +66,15 @@
 | listing_agent_id | integer   | not null, ref: users.id  |
 | ac               | varchar   |                          |
 
-```
-table property_imgs {
-  id integer pk [not null]
-  property_id integer [not null, ref: > properties.id]
-  img_url text [not null]
-  description text
-}
-```
+# Property Images
+| Column Name | Data Type | Details                      |
+|-------------|-----------|------------------------------|
+| id          | integer   | pk, not null                 |
+| property_id | integer   | not null, ref: properties.id |
+| img_url     | text      | not null                     |
+| description | text      |                              |
+
+
 ```
 table reviews {
   id integer pk [not null]
