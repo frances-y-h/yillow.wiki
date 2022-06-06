@@ -8,10 +8,27 @@
 - [ ] I need to provide username, email, and password
 - [ ] Upon signup, I am still at the splash page, just the upper right nav bar showing that I have been signed in
 
-User can sign up, login, and logout
-Login is not required for viewing properties
-User can edit their own username and photo
-User demo login
+## Login
+* As a user, I would like to be able to login
+
+***Acceptance Criteria***
+- [ ] At the top right of the nav bar, I can click on the Sign in, input my credentials and sign in.
+- [ ] If I input the incorrect credentials, it would show "email or password incorrect"
+
+## Logout
+* As a user, I would like to be able to logout
+
+***Acceptance Criteria***
+- [ ] After signing in, the signing button on the nav bar turned to sign out
+- [ ] Upon clicking sign out button, nav bar changed to Sign in and I am redirected to the splash page if I was in my account page
+
+# Agent
+## Create
+* As a agent, I would like to be able to sign up
+
+***Acceptance Criteria***
+- [ ] At the signup page, there is a checkbox "I am an industry professional" which separates us from regular user and agent
+
 2. Agent: new account (create, update) demo login
 Agent can sign up, login, and logout
 Agent can claim properties that they listed
