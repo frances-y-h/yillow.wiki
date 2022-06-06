@@ -74,16 +74,15 @@
 | img_url     | text      | not null                     |
 | description | text      |                              |
 
+# Reviews
+| Column Name | Data Type | Details                 |
+|-------------|-----------|-------------------------|
+| id          | integer   | pk, not null            |
+| agent_id    | integer   | not null, ref: users.id |
+| user_id     | integer   | not null, ref: users.id |
+| rating      | integer   | not null                |
+| review      | text      |                         |
 
-```
-table reviews {
-  id integer pk [not null]
-  agent_id integer [not null, ref: > users.id]
-  user_id integer [not null, ref: > users.id]
-  rating integer [not null]
-  review text
-}
-```
 ```
 table appointments {
   id integer pk [not null]
