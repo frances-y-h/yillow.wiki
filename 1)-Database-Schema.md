@@ -5,15 +5,16 @@
 | Column Names   | Data Type | Details                  |
 |----------------|-----------|--------------------------|
 | id             | integer   | pk, not null             |
-| username       | varchar   |  not null                |
-| email          | varchar   | not null, unique         |
-| phone          | varchar   |                          |
-| agnet          | boolean   | not null, default: false |
-| licnese_num    | varchar   | unique                   |
-| bio            | text      |                          |
+| username       | varchar(40)   |  not null                |
+| email          | varchar(255)   | not null, unique         |
+| hashed_password| varchar(255) | not null |
+| phone          | varchar(40)   |                          |
+| agent          | boolean   | not null, default: false |
+| licnese_num    | varchar(20)   | unique                   |
+| bio            | text(2000)      |                          |
 | photo          | text      |                          |
-| broker_license | varchar   |                          |
-| office         | varchar   |                          |
+| broker_license | varchar(40)   |                          |
+| office         | varchar(100)   |                          |
 
 # States
 | Column Name | Data Type | Details          |
