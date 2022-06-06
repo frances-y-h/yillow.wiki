@@ -29,18 +29,18 @@
 | id          | integer   | pk, not null     |
 | status      | varchar   | not null, unique |
 
-```
-table states {
-  id integer pk [not null]
-  state varchar [not null, unique]
-}
-```
-```
-table types {
-  id integer pk [not null]
-  type varchar  [not null, unique]
-}
-```
+# States
+| Column Name | Data Type | Details          |
+|-------------|-----------|------------------|
+| id          | integer   | pk, not null     |
+| states      | varchar   | not null, unique |
+
+# Types
+| Column Name | Data Type | Details          |
+|-------------|-----------|------------------|
+| id          | integer   | pk, not null     |
+| type        | varchar   | not null, unique |
+
 ```
 table properties {
   id integer pk [not null]
