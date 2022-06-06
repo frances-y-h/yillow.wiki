@@ -1,21 +1,19 @@
 ![Screen Shot 2022-06-06 at 2 13 01 PM](https://user-images.githubusercontent.com/97005157/172251100-e4173222-d2a1-4b06-bbb5-dd5f880e0a14.png)
 
+# Users
+| Column Names   | Data Type | Details                  |
+|----------------|-----------|--------------------------|
+| id             | integer   | pk, not null             |
+| username       | varchar   |  not null                |
+| email          | varchar   | not null, unique         |
+| phone          | varchar   |                          |
+| agnet          | boolean   | not null, default: false |
+| licnese_num    | varchar   | unique                   |
+| bio            | text      |                          |
+| photo          | text      |                          |
+| broker_license | varchar   |                          |
+| office         | varchar   |                          |
 
-
-```
-table users {
-  id integer pk [not null]
-  username varchar [not null]
-  email varchar [not null, unique]
-  phone varchar
-  agent boolean [not null]
-  license_num varchar [unique]
-  bio text
-  photo text
-  broker_license varchar
-  office varchar
-}
-```
 ```
 table agent_areas {
   id integer pk [not null]
