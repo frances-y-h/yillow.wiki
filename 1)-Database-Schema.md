@@ -41,32 +41,31 @@
 | id          | integer   | pk, not null     |
 | type        | varchar   | not null, unique |
 
-```
-table properties {
-  id integer pk [not null]
-  status_id integer [not null, ref: > status.id]
-  st_num varchar [not null]
-  st_name varchar [not null]
-  city varchar [not null]
-  state_id integer [not null, ref: > states.id]
-  zip varchar [not null]
-  type_id integer [not null, ref: > types.id]
-  price integer [not null]
-  bed integer [not null]
-  bath float [not null]
-  sqft integer [not null]
-  lot integer [not null]
-  listing_id varchar [not null]
-  listing_date datetime [not null]
-  yr_built integer
-  hoa boolean [not null]
-  hoa_fee integer
-  garage integer
-  description text
-  listing_agent_id integer [not null, ref: > users.id]
-  ac varcar
-}
-```
+# Properties
+| Column Name      | Data Type | Details                  |
+|------------------|-----------|--------------------------|
+| id               | integer   | pk, not null             |
+| status_id        | integer   | not null, ref: status.id |
+| st_num           | varchar   | not null                 |
+| st_name          | varchar   | not null                 |
+| city             | varchar   | not null                 |
+| zip              | varchar   | not null                 |
+| type_id          | integer   | not null, ref:types.id   |
+| price            | integer   | not null                 |
+| bed              | integer   | not null                 |
+| bath             | float     | not null                 |
+| sqft             | integer   | not null                 |
+| lot              | integer   | not null                 |
+| listing_id       | varchar   | not null                 |
+| listing_date     | datetime  | not null                 |
+| yr_built         | integer   |                          |
+| hoa              | boolean   |                          |
+| hoa_fee          | integer   |                          |
+| garage           | integer   |                          |
+| description      | text      |                          |
+| listing_agent_id | integer   | not null, ref: users.id  |
+| ac               | varchar   |                          |
+
 ```
 table property_imgs {
   id integer pk [not null]
