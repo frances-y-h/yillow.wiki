@@ -1,4 +1,4 @@
-![Screen Shot 2022-06-06 at 1 52 09 PM](https://user-images.githubusercontent.com/97005157/172247063-0f6f48a3-3c78-4ae1-bd2a-b61cc58f1dd8.png)
+![Screen Shot 2022-06-06 at 2 13 01 PM](https://user-images.githubusercontent.com/97005157/172250210-cff4f551-3b60-46ca-ba28-671d32aba50b.png)
 
 
 ```
@@ -92,6 +92,7 @@ table appointments {
   property_id integer [not null, ref: > properties.id]
   appointment datetime [not null]
   message text
+  canceled boolean
 }
 ```
 ```
