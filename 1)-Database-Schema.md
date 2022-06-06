@@ -15,20 +15,20 @@
 | broker_license | varchar   |                          |
 | office         | varchar   |                          |
 
-```
-table agent_areas {
-  id integer pk [not null]
-  agent_id integer [not null, ref: > users.id]
-  zip varchar [not null]
-}
+# Agent Areas
+| Column Name | Data Type | Details                |
+|-------------|-----------|------------------------|
+| id          | integer   | pk, not null           |
+| agent_id    | integer   | not null, ref: user.id |
+| zip         | varchar   | not null               |
 
-```
-```
-table status {
-  id integer pk [not null]
-  status varchar [not null, unique]
-}
-```
+
+# Status
+| Column Name | Data Type | Details          |
+|-------------|-----------|------------------|
+| id          | integer   | pk, not null     |
+| status      | varchar   | not null, unique |
+
 ```
 table states {
   id integer pk [not null]
