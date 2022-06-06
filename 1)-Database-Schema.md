@@ -1,4 +1,5 @@
-![Screen Shot 2022-06-06 at 2 13 01 PM](https://user-images.githubusercontent.com/97005157/172251100-e4173222-d2a1-4b06-bbb5-dd5f880e0a14.png)
+![Screen Shot 2022-06-06 at 2 25 11 PM](https://user-images.githubusercontent.com/97005157/172251912-f6f6beb5-0dc3-4fdb-afdc-a53bcb676a2d.png)
+
 
 # Users
 | Column Names   | Data Type | Details                  |
