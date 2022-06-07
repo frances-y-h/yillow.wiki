@@ -1,4 +1,6 @@
-<img width="704" alt="Screen Shot 2022-06-07 at 8 32 46 AM" src="https://user-images.githubusercontent.com/97005157/172421322-86780457-974e-4629-89de-650741bf3832.png">
+
+<img width="687" alt="Screen Shot 2022-06-07 at 8 42 33 AM" src="https://user-images.githubusercontent.com/97005157/172423492-12d6ea66-5fd9-4aea-a65b-f9051dce706b.png">
+
 
 
 # Users
@@ -63,7 +65,7 @@
 | agent_id    | integer   | not null, ref: users.id |
 | user_id     | integer   | not null, ref: users.id |
 | rating      | integer   | not null                |
-| review      | varchar(255)      |                         |
+| content      | varchar(255)      |                         |
 
 # Appointments
 | Column Name | Data Type | Details                      |
