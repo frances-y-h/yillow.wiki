@@ -20,28 +20,28 @@
 | Column Name | Data Type | Details          |
 |-------------|-----------|------------------|
 | id          | integer   | pk, not null     |
-| states      | varchar   | not null, unique |
+| states      | varchar(2)  | not null, unique |
 
 
 # Properties
 | Column Name      | Data Type | Details                  |
 |------------------|-----------|--------------------------|
 | id               | integer   | pk, not null             |
-| status           | varchar   | not null                 |
-| st_num           | varchar   | not null                 |
-| st_name          | varchar   | not null                 |
-| city             | varchar   | not null                 |
-| state            | integer   | not null, ref: states.id  |
-| zip              | varchar   | not null                 |
-| type             | varchar   | not null                 |
+| status           | varchar(20)   | not null                 |
+| st_num           | varchar(255)   | not null                 |
+| st_name          | varchar(100)   | not null                 |
+| city             | varchar(255)   | not null                 |
+| state_id            | integer   | not null, ref: states.id  |
+| zip              | varchar(5)   | not null                 |
+| type             | varchar(20)   | not null                 |
 | price            | integer   | not null                 |
 | bed              | integer   | not null                 |
 | bath             | float     | not null                 |
 | sqft             | integer   | not null                 |
 | lot              | integer   | not null                 |
-| listing_id       | varchar   | not null                 |
+| listing_id       | varchar(50)   | not null                 |
 | listing_date     | datetime  | not null                 |
-| description      | text      |                          |
+| description      | text(2000)      |                          |
 | listing_agent_id | integer   | not null, ref: users.id  |
 
 
@@ -51,7 +51,7 @@
 | id          | integer   | pk, not null                 |
 | property_id | integer   | not null, ref: properties.id |
 | img_url     | text      | not null                     |
-| description | text      |                              |
+| description | text(2000)      |                              |
 
 # Reviews
 | Column Name | Data Type | Details                 |
@@ -60,7 +60,7 @@
 | agent_id    | integer   | not null, ref: users.id |
 | user_id     | integer   | not null, ref: users.id |
 | rating      | integer   | not null                |
-| review      | text      |                         |
+| review      | varchar(255)      |                         |
 
 # Appointments
 | Column Name | Data Type | Details                      |
@@ -70,7 +70,7 @@
 | user_id     | integer   | not null, ref: users.id      |
 | property_id | integer   | not null, ref: properties.id |
 | appointment | datetime  | not null                     |
-| message     | text      |                              |
+| message     | varcar(255)      |                              |
 | canceled    | boolean   |                              |
 
 
