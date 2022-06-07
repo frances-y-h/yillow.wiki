@@ -1,4 +1,6 @@
-![Screen Shot 2022-06-06 at 3 02 45 PM](https://user-images.githubusercontent.com/97005157/172256737-0e2a766d-cac0-4e6c-a0a1-482bdd072561.png)
+
+<img width="750" alt="Screen Shot 2022-06-07 at 6 42 40 AM" src="https://user-images.githubusercontent.com/97005157/172395446-3f8f4d59-ce0d-419b-b702-7330c25e0621.png">
+
 
 
 # Users
@@ -15,6 +17,7 @@
 | photo          | text      |                          |
 | broker_license | varchar(40)   |                          |
 | office         | varchar(100)   |                          |
+
 
 # States
 | Column Name | Data Type | Details          |
@@ -43,7 +46,8 @@
 | listing_date     | datetime  | not null                 |
 | description      | text(2000)      |                          |
 | listing_agent_id | integer   | not null, ref: users.id  |
-
+| lat            | float   | not null                 |
+| long            | float   | not null                 |
 
 # Property Images
 | Column Name | Data Type | Details                      |
