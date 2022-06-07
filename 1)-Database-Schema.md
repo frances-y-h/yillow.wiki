@@ -1,6 +1,4 @@
-
-<img width="750" alt="Screen Shot 2022-06-07 at 6 42 40 AM" src="https://user-images.githubusercontent.com/97005157/172395446-3f8f4d59-ce0d-419b-b702-7330c25e0621.png">
-
+<img width="704" alt="Screen Shot 2022-06-07 at 8 32 46 AM" src="https://user-images.githubusercontent.com/97005157/172421322-86780457-974e-4629-89de-650741bf3832.png">
 
 
 # Users
@@ -48,6 +46,7 @@
 | listing_agent_id | integer   | not null, ref: users.id  |
 | lat            | float   | not null                 |
 | long            | float   | not null                 |
+| front_img | string | |
 
 # Property Images
 | Column Name | Data Type | Details                      |
