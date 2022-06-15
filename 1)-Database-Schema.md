@@ -1,5 +1,4 @@
-
-<img width="687" alt="Screen Shot 2022-06-07 at 8 42 33 AM" src="https://user-images.githubusercontent.com/97005157/172423492-12d6ea66-5fd9-4aea-a65b-f9051dce706b.png">
+<img width="793" alt="Screen Shot 2022-06-15 at 7 45 54 AM" src="https://user-images.githubusercontent.com/97005157/173856386-2d9df965-2feb-436d-bab5-5419e3c1de28.png">
 
 
 
@@ -49,6 +48,8 @@
 | lat            | float   | not null                 |
 | long            | float   | not null                 |
 | front_img | string | |
+| garage | integer | |
+| built | integer | |
 
 # Property Images
 | Column Name | Data Type | Details                      |
@@ -65,7 +66,7 @@
 | agent_id    | integer   | not null, ref: users.id |
 | user_id     | integer   | not null, ref: users.id |
 | rating      | integer   | not null                |
-| content      | varchar(255)      |                         |
+| content      | varchar(2000)      |                         |
 
 # Appointments
 | Column Name | Data Type | Details                      |
@@ -78,4 +79,9 @@
 | message     | varcar(255)      |                              |
 | canceled    | boolean   |                              |
 
-
+# Agent Areas
+| Column Name | Data Type | Details                      |
+|-------------|-----------|------------------------------|
+| id          | integer   | pk, not null                 |
+| agent_id    | integer   | not null, ref: users.id      |
+| zip | varcar(5) | not null |
